@@ -625,6 +625,7 @@ textarea{
 
     .container{
         max-width: 1296px;
+        margin-inline: 3.5rem;
     }
 
     .nav{
@@ -703,7 +704,15 @@ textarea{
         justify-content: center;
         align-items: center;
     }
+
+    .about-container,
+    .ido,
+    .services-container,
+    .clients-container{
+        margin-inline: auto;
+    }
 }
+
 
 
 
